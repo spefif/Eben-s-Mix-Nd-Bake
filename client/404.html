@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#8B5E3C">
+  <title>Page Not Found — Eben's Mix Nd Bake</title>
+
+  <link rel="stylesheet" href="assets/css/variables.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+
+  <style>
+    .not-found {
+      min-height: calc(100vh - var(--header-height));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(120deg, var(--cream-soft) 0%, #FBEAD3 48%, var(--cream) 100%);
+    }
+    .not-found-inner {
+      text-align: center;
+      padding: 60px 24px;
+      max-width: 520px;
+    }
+    .not-found-number {
+      font-family: var(--font-display);
+      font-size: clamp(6rem, 20vw, 10rem);
+      font-weight: 900;
+      color: var(--primary);
+      line-height: 1;
+      margin-bottom: 8px;
+    }
+    .not-found-inner h1 {
+      font-size: 1.8rem;
+      margin-bottom: 16px;
+    }
+    .not-found-inner p {
+      max-width: 380px;
+      margin: 0 auto 36px;
+    }
+    .not-found-actions {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .wheat-icon {
+      width: 64px;
+      height: 64px;
+      color: var(--accent);
+      margin: 0 auto 20px;
+    }
+  </style>
+</head>
+<body data-page="">
+
+  <div id="icon-sprite" aria-hidden="true"></div>
+  <div id="site-header"></div>
+
+  <main>
+    <div class="not-found">
+      <div class="not-found-inner">
+
+        <svg class="wheat-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="12" y1="22" x2="12" y2="4"/>
+          <circle cx="12" cy="3" r="1"/>
+          <path d="M12 7 L8 4.5 M12 7 L16 4.5"/>
+          <path d="M12 11 L8 8.5 M12 11 L16 8.5"/>
+          <path d="M12 15 L8 12.5 M12 15 L16 12.5"/>
+          <path d="M12 19 L8 16.5 M12 19 L16 16.5"/>
+        </svg>
+
+        <div class="not-found-number">404</div>
+
+        <h1>This Page Is Not in the Oven</h1>
+        <p>Looks like this page doesn't exist — or maybe we moved it. Try heading back to the homepage or browsing the menu.</p>
+
+        <div class="not-found-actions">
+          <a class="btn btn-primary" href="index.html">Back to Home</a>
+          <a class="btn btn-outline" href="shop.html">Browse the Menu</a>
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

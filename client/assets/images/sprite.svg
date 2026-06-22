@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+
+  <!-- Wheat stalk — used for brand logo + ingredients icon -->
+  <symbol id="icon-wheat" viewBox="0 0 24 24">
+    <line x1="12" y1="22" x2="12" y2="4"/>
+    <circle cx="12" cy="3" r="1"/>
+    <path d="M12 7 L8 4.5 M12 7 L16 4.5"/>
+    <path d="M12 11 L8 8.5 M12 11 L16 8.5"/>
+    <path d="M12 15 L8 12.5 M12 15 L16 12.5"/>
+    <path d="M12 19 L8 16.5 M12 19 L16 16.5"/>
+  </symbol>
+
+  <!-- Cake slice -->
+  <symbol id="icon-cake" viewBox="0 0 24 24">
+    <circle cx="12" cy="3.2" r="1"/>
+    <path d="M8.5 6.5 Q12 3.5 15.5 6.5"/>
+    <path d="M4.5 20 L8.5 6.5 L15.5 6.5 L19.5 20 Z"/>
+    <path d="M6.4 14 L17.6 14"/>
+    <path d="M7.6 10 L16.4 10"/>
+  </symbol>
+
+  <!-- Cookie -->
+  <symbol id="icon-cookie" viewBox="0 0 24 24">
+    <path d="M21 13.2c-1.7.3-3.4-.5-4.2-2-.9 1.4-2.6 2.1-4.2 1.6-1.5-.5-2.5-1.9-2.6-3.4-1.6-.4-2.8-1.7-3-3.4-2.6 1.4-4.3 4.1-4.3 7.2 0 4.6 3.7 8.3 8.3 8.3 4.3 0 7.9-3.3 8.3-7.6.1-.2-.1-.5-.3-.7Z"/>
+    <circle cx="9" cy="14" r=".8"/>
+    <circle cx="13" cy="16.5" r=".8"/>
+    <circle cx="15.5" cy="12.5" r=".8"/>
+    <circle cx="10.5" cy="17.8" r=".8"/>
+  </symbol>
+
+  <!-- Croissant -->
+  <symbol id="icon-croissant" viewBox="0 0 24 24">
+    <path d="M3 17.5C3.5 10 9 4.5 18 5.5 13 6.5 8.5 11 7.5 17 7 20 11 21 16.5 19.5"/>
+    <path d="M8.8 11.3 11.5 9.6"/>
+    <path d="M8 14.8 11.2 13.3"/>
+    <path d="M8.3 18 11.8 16.8"/>
+  </symbol>
+
+  <!-- Tiered / custom cake -->
+  <symbol id="icon-tiered-cake" viewBox="0 0 24 24">
+    <path d="M12 3 L12 5.5"/>
+    <path d="M10.5 6.5 C10.5 5.5 13.5 5.5 13.5 6.5 C13.5 7.3 10.5 7.3 10.5 6.5Z"/>
+    <rect x="8" y="7.5" width="8" height="4" rx="1"/>
+    <rect x="5" y="11.5" width="14" height="5" rx="1"/>
+    <rect x="3" y="16.5" width="18" height="4.5" rx="1"/>
+  </symbol>
+
+  <!-- Donut -->
+  <symbol id="icon-donut" viewBox="0 0 24 24">
+    <circle cx="12" cy="12" r="9"/>
+    <circle cx="12" cy="12" r="3.4"/>
+    <path d="M8 6.5 L9 5.5 M13 4.6 L13.6 3.4 M17.5 7 L19 6.3 M19.5 12 L21 12 M17 17.5 L18.3 18.6 M7 17.8 L6 19"/>
+  </symbol>
+
+  <!-- Bread loaf -->
+  <symbol id="icon-bread" viewBox="0 0 24 24">
+    <path d="M3 16.5C3 11 6.5 7 12 7s9 4 9 9.5c0 1.4-.9 2.5-2.5 2.5h-13C4 19 3 17.9 3 16.5Z"/>
+    <path d="M7 9.5 9.5 14.5 M11 8.7 13 14.5 M15 9.3 16.8 14.5"/>
+  </symbol>
+
+  <!-- Oven -->
+  <symbol id="icon-oven" viewBox="0 0 24 24">
+    <rect x="3" y="3" width="18" height="18" rx="2"/>
+    <line x1="3" y1="8" x2="21" y2="8"/>
+    <circle cx="6" cy="5.5" r=".6"/>
+    <circle cx="9" cy="5.5" r=".6"/>
+    <circle cx="12" cy="5.5" r=".6"/>
+    <rect x="6.5" y="11" width="11" height="7" rx="1.5"/>
+    <path d="M12 12.8c1.2 1 1.2 2.2 0 3.2-1.2-1-1.2-2.2 0-3.2Z"/>
+  </symbol>
+
+  <!-- Sparkle / custom orders -->
+  <symbol id="icon-sparkle" viewBox="0 0 24 24">
+    <path d="M12 3 C12.6 7 13 8 17.5 8.5 13 9 12.6 9.4 12 13.5 11.4 9.4 11 9 6.5 8.5 11 8 11.4 7 12 3Z"/>
+    <path d="M5.5 14 C5.8 16 6 16.4 8.5 16.6 6 16.8 5.8 17.2 5.5 19.3 5.2 17.2 5 16.8 2.5 16.6 5 16.4 5.2 16 5.5 14Z"/>
+    <path d="M17 14.5 C17.3 16 17.5 16.3 19.5 16.5 17.5 16.7 17.3 17 17 18.5 16.7 17 16.5 16.7 14.5 16.5 16.5 16.3 16.7 16 17 14.5Z"/>
+  </symbol>
+
+  <!-- Star (filled, ratings) -->
+  <symbol id="icon-star" viewBox="0 0 24 24">
+    <path d="M12 2.8 14.6 8.6 21 9.3 16.3 13.6 17.6 19.9 12 16.7 6.4 19.9 7.7 13.6 3 9.3 9.4 8.6Z"/>
+  </symbol>
+
+  <!-- WhatsApp -->
+  <symbol id="icon-whatsapp" viewBox="0 0 24 24">
+    <path d="M12 2C6.5 2 2 6.4 2 11.9c0 1.9.5 3.7 1.5 5.3L2.5 22l4.9-1.3c1.5.8 3.2 1.3 4.9 1.3 5.5 0 10-4.4 10-9.9S17.8 2 12.3 2Zm5.4 14.3c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3.1 0-1.4.7-2.1 1-2.4.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5.2.5.7 1.7.8 1.8.1.2.1.3 0 .5-.1.2-.2.3-.3.5-.2.2-.3.3-.5.5-.2.2-.4.4-.2.8.2.4 1 1.5 2.1 2.4 1.4 1.2 2.1 1.4 2.5 1.6.4.2.6.1.8-.1.2-.3.7-.8.9-1 .2-.2.4-.2.7-.1.2.1 1.6.8 1.9 1 .3.2.5.2.5.4.1.3.1.7-.1 1.2Z"/>
+  </symbol>
+
+  <!-- Location pin -->
+  <symbol id="icon-pin" viewBox="0 0 24 24">
+    <path d="M12 21.5C12 21.5 5 15.5 5 10.2 5 6.2 8.1 3 12 3s7 3.2 7 7.2C19 15.5 12 21.5 12 21.5Z"/>
+    <circle cx="12" cy="10" r="2.6"/>
+  </symbol>
+
+  <!-- Phone -->
+  <symbol id="icon-phone" viewBox="0 0 24 24">
+    <path d="M5.5 3.5h2.7l1.6 4.3-1.9 1.9c1 2.2 2.8 4 5 5l1.9-1.9 4.3 1.6V17c0 1.4-1.1 2.5-2.5 2.5C9.5 19.5 4.5 14.5 4.5 7.5c0-1.4 1-2.5 1-4Z"/>
+  </symbol>
+
+  <!-- Mail -->
+  <symbol id="icon-mail" viewBox="0 0 24 24">
+    <rect x="3" y="5" width="18" height="14" rx="2"/>
+    <path d="M3.5 6 12 13 20.5 6"/>
+  </symbol>
+
+  <!-- Menu (hamburger) -->
+  <symbol id="icon-menu" viewBox="0 0 24 24">
+    <line x1="3" y1="6" x2="21" y2="6"/>
+    <line x1="3" y1="12" x2="21" y2="12"/>
+    <line x1="3" y1="18" x2="21" y2="18"/>
+  </symbol>
+
+  <!-- Close (X) -->
+  <symbol id="icon-close" viewBox="0 0 24 24">
+    <line x1="5" y1="5" x2="19" y2="19"/>
+    <line x1="19" y1="5" x2="5" y2="19"/>
+  </symbol>
+
+  <!-- Photo / image placeholder -->
+  <symbol id="icon-photo" viewBox="0 0 24 24">
+    <rect x="3" y="4" width="18" height="16" rx="2"/>
+    <circle cx="9" cy="10" r="1.6"/>
+    <path d="M3 17 8 12 12 15 16 11 21 16"/>
+  </symbol>
+
+  <!-- Instagram -->
+  <symbol id="icon-instagram" viewBox="0 0 24 24">
+    <rect x="3" y="3" width="18" height="18" rx="5"/>
+    <circle cx="12" cy="12" r="4"/>
+    <circle cx="17.3" cy="6.7" r=".9" fill="currentColor" stroke="none"/>
+  </symbol>
+
+  <!-- Facebook -->
+  <symbol id="icon-facebook" viewBox="0 0 24 24">
+    <path d="M14 21v-7h2.4l.4-3H14V9c0-.9.2-1.5 1.6-1.5H17V4.8c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2V11H8v3h2.5v7Z"/>
+  </symbol>
+
+  <!-- Cup / drink -->
+  <symbol id="icon-cup" viewBox="0 0 24 24">
+    <path d="M6 3h12l-1.2 15.5A2 2 0 0 1 14.8 20H9.2a2 2 0 0 1-2-1.5L6 3Z"/>
+    <line x1="5" y1="3" x2="19" y2="3"/>
+    <path d="M8 9c2 1 6 1 8 0"/>
+    <path d="M8.5 13c2 1 5 1 7 0"/>
+  </symbol>
+
+  <!-- Search -->
+  <symbol id="icon-search" viewBox="0 0 24 24">
+    <circle cx="10.5" cy="10.5" r="6.5"/>
+    <line x1="20" y1="20" x2="15.2" y2="15.2"/>
+  </symbol>
+
+  <!-- Send (paper plane) -->
+  <symbol id="icon-send" viewBox="0 0 24 24">
+    <path d="M21 3 11 13"/>
+    <path d="M21 3 14.5 21 11 13 3 9.5 21 3Z"/>
+  </symbol>
+
+  <!-- Check -->
+  <symbol id="icon-check" viewBox="0 0 24 24">
+    <path d="M4 12.5 9 17.5 20 6.5"/>
+  </symbol>
+
+  <!-- Arrow -->
+  <symbol id="icon-arrow" viewBox="0 0 24 24">
+    <line x1="4" y1="12" x2="19" y2="12"/>
+    <path d="M13 6l6 6-6 6"/>
+  </symbol>
+
+</svg>

@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Custom Cake Builder — Eben's Mix Nd Bake</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#8B5E3C">
+  <meta name="description" content="Design your custom cake at Eben's Mix Nd Bake. Choose size, flavor, filling and frosting and get an instant price estimate.">
+
+  <link rel="stylesheet" href="assets/css/variables.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/cake-builder.css">
+</head>
+<body data-page="cake-builder">
+
+  <div id="icon-sprite" aria-hidden="true"></div>
+  <div id="site-header"></div>
+
+  <main>
+
+    <!-- ============ PAGE BANNER ============ -->
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Made exactly for you</span>
+        <h1>Build Your Custom Cake</h1>
+        <p>Pick your size, flavor, filling and frosting — we'll build your price in real time, then send you a WhatsApp confirmation before you pay anything.</p>
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Custom Cakes</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BUILDER ============ -->
+    <section>
+      <div class="container">
+        <div class="builder-grid">
+
+          <!-- ── Left: form steps ── -->
+          <div class="builder-form" data-reveal="left">
+
+            <!-- Step 1: Size -->
+            <div class="builder-step">
+              <div class="step-header">
+                <span class="step-number">1</span>
+                <h3>Choose a Size</h3>
+              </div>
+              <div class="option-grid">
+                <button class="option-btn" data-option-group="size" data-value="6 inch" aria-pressed="false">6 inch</button>
+                <button class="option-btn" data-option-group="size" data-value="8 inch" aria-pressed="false">8 inch</button>
+                <button class="option-btn" data-option-group="size" data-value="10 inch" aria-pressed="false">10 inch</button>
+                <button class="option-btn" data-option-group="size" data-value="12 inch" aria-pressed="false">12 inch</button>
+                <button class="option-btn" data-option-group="size" data-value="Tiered (2)" aria-pressed="false">Tiered 2</button>
+                <button class="option-btn" data-option-group="size" data-value="Tiered (3)" aria-pressed="false">Tiered 3</button>
+              </div>
+            </div>
+
+            <!-- Step 2: Flavor -->
+            <div class="builder-step">
+              <div class="step-header">
+                <span class="step-number">2</span>
+                <h3>Choose a Flavor</h3>
+              </div>
+              <div class="option-grid">
+                <button class="option-btn" data-option-group="flavor" data-value="Vanilla" aria-pressed="false">Vanilla</button>
+                <button class="option-btn" data-option-group="flavor" data-value="Chocolate" aria-pressed="false">Chocolate</button>
+                <button class="option-btn" data-option-group="flavor" data-value="Red Velvet" aria-pressed="false">Red Velvet</button>
+                <button class="option-btn" data-option-group="flavor" data-value="Lemon" aria-pressed="false">Lemon</button>
+                <button class="option-btn" data-option-group="flavor" data-value="Carrot" aria-pressed="false">Carrot</button>
+                <button class="option-btn" data-option-group="flavor" data-value="Banana" aria-pressed="false">Banana</button>
+              </div>
+            </div>
+
+            <!-- Step 3: Filling -->
+            <div class="builder-step">
+              <div class="step-header">
+                <span class="step-number">3</span>
+                <h3>Choose a Filling</h3>
+              </div>
+              <div class="option-grid">
+                <button class="option-btn" data-option-group="filling" data-value="None" aria-pressed="false">None</button>
+                <button class="option-btn" data-option-group="filling" data-value="Buttercream" aria-pressed="false">Buttercream</button>
+                <button class="option-btn" data-option-group="filling" data-value="Whipped Cream" aria-pressed="false">Whipped Cream</button>
+                <button class="option-btn" data-option-group="filling" data-value="Chocolate Ganache" aria-pressed="false">Ganache</button>
+                <button class="option-btn" data-option-group="filling" data-value="Fruit Jam" aria-pressed="false">Fruit Jam</button>
+              </div>
+            </div>
+
+            <!-- Step 4: Frosting -->
+            <div class="builder-step">
+              <div class="step-header">
+                <span class="step-number">4</span>
+                <h3>Choose a Frosting</h3>
+              </div>
+              <div class="option-grid">
+                <button class="option-btn" data-option-group="frosting" data-value="Buttercream" aria-pressed="false">Buttercream</button>
+                <button class="option-btn" data-option-group="frosting" data-value="Fondant" aria-pressed="false">Fondant</button>
+                <button class="option-btn" data-option-group="frosting" data-value="Whipped Cream" aria-pressed="false">Whipped Cream</button>
+                <button class="option-btn" data-option-group="frosting" data-value="Naked" aria-pressed="false">Naked</button>
+              </div>
+            </div>
+
+            <!-- Step 5: Theme & details -->
+            <div class="builder-step">
+              <div class="step-header">
+                <span class="step-number">5</span>
+                <h3>Theme &amp; Occasion (optional)</h3>
+              </div>
+              <div style="display:grid;gap:18px;">
+                <div>
+                  <label class="builder-label" for="field-theme">Theme / Occasion</label>
+                  <input id="field-theme" class="builder-input" type="text" placeholder="e.g. Birthday, Wedding, Graduation, Floral">
+                </div>
+                <div>
+                  <label class="builder-label" for="field-date">Needed by (date)</label>
+                  <input id="field-date" class="builder-input" type="date">
+                </div>
+              </div>
+            </div>
+
+            <!-- Step 6: Contact -->
+            <div class="builder-step">
+              <div class="step-header">
+                <span class="step-number">6</span>
+                <h3>Your Details</h3>
+              </div>
+              <div style="display:grid;gap:18px;">
+                <div>
+                  <label class="builder-label" for="field-name">Your Name</label>
+                  <input id="field-name" class="builder-input" type="text" placeholder="e.g. Chiamaka Obi">
+                </div>
+                <div>
+                  <label class="builder-label" for="field-phone">Phone Number</label>
+                  <input id="field-phone" class="builder-input" type="tel" placeholder="e.g. 0815 000 0000">
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <!-- ── Right: live price card ── -->
+          <aside data-reveal="right">
+            <div class="price-card">
+              <h3>Your Order Summary</h3>
+
+              <ul class="price-breakdown">
+                <li>
+                  <div class="line-label">
+                    Size
+                    <div class="line-note">Base price varies by size</div>
+                  </div>
+                  <span class="line-value" id="disp-size">Not selected</span>
+                </li>
+                <li>
+                  <div class="line-label">Flavor</div>
+                  <span class="line-value" id="disp-flavor">Not selected</span>
+                </li>
+                <li>
+                  <div class="line-label">Filling</div>
+                  <span class="line-value" id="disp-filling">Not selected</span>
+                </li>
+                <li>
+                  <div class="line-label">Frosting</div>
+                  <span class="line-value" id="disp-frosting">Not selected</span>
+                </li>
+              </ul>
+
+              <div class="price-total">
+                <span>Estimated Total</span>
+                <strong id="disp-total">₦0</strong>
+              </div>
+
+              <a
+                id="order-btn"
+                class="btn btn-primary"
+                href="#"
+                target="_blank"
+                rel="noopener"
+                style="opacity:0.5;pointer-events:none;"
+              >
+                <svg class="icon icon-fill" aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+                Send Order on WhatsApp
+              </a>
+              <p class="price-card-note">Select all options above to enable the order button. Price is an estimate — we'll confirm before you pay.</p>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section style="background:var(--cream-soft);">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Simple process</span>
+          <h2>How It Works</h2>
+        </div>
+        <div class="how-grid" data-reveal="up">
+          <div class="how-step">
+            <span class="how-num">1</span>
+            <h3>Build Your Cake</h3>
+            <p>Choose your size, flavor, filling and frosting using the form above. The price updates in real time.</p>
+          </div>
+          <div class="how-step">
+            <span class="how-num">2</span>
+            <h3>Send on WhatsApp</h3>
+            <p>Hit "Send Order" — your details arrive in a pre-filled WhatsApp message. No payment yet.</p>
+          </div>
+          <div class="how-step">
+            <span class="how-num">3</span>
+            <h3>We Confirm &amp; Bake</h3>
+            <p>We reply with a final price, pickup/delivery date and payment details. Then we get baking.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="site-footer"></div>
+
+  <a class="float-order" href="https://wa.me/2347054272885?text=Hello%20Eben%27s%20Mix%20Nd%20Bake%2C%20I%27d%20like%20to%20discuss%20a%20custom%20cake." target="_blank" rel="noopener">
+    <svg class="icon icon-fill" aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+    <span>Order on WhatsApp</span>
+  </a>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/cake-builder.js"></script>
+</body>
+</html>

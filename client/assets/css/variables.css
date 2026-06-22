@@ -1,0 +1,40 @@
+/* ============================================
+   Eben's Mix Nd Bake — Design Tokens
+   ============================================ */
+
+:root {
+  /* --- Color palette --- */
+  --cream:        #F5F1EA;  /* page background */
+  --cream-soft:   #FBF8F2;  /* card / panel background */
+  --espresso:     #4A2E1E;  /* deep brown — headings, header, icon strokes */
+  --primary:      #8B5E3C;  /* warm brown — buttons, nav */
+  --primary-dark: #6E462A;  /* hover state for primary */
+  --accent:       #C68642;  /* caramel — icon fills, highlights */
+  --raspberry:    #C0524A;  /* berry red — price tags, badges */
+  --text:         #2B2B2B;  /* body text */
+  --text-soft:    #7A6A5C;  /* muted / secondary text */
+  --border:       rgba(74, 46, 30, 0.12);
+
+  /* --- Typography --- */
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body:    'Poppins', 'Segoe UI', sans-serif;
+  --font-accent:  'Caveat', cursive;
+
+  /* --- Layout --- */
+  --container-width: 1180px;
+  --container-pad:   24px;
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 28px;
+  --radius-pill: 999px;
+
+  /* --- Shadow --- */
+  --shadow-sm: 0 4px 14px rgba(74, 46, 30, 0.08);
+  --shadow-md: 0 12px 32px rgba(74, 46, 30, 0.12);
+
+  /* --- Motion --- */
+  --transition: 0.25s ease;
+
+  /* --- Header height (used for sticky offsets) --- */
+  --header-height: 76px;
+}

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop — Eben's Mix Nd Bake</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#8B5E3C">
+  <meta name="description" content="Browse the full menu at Eben's Mix Nd Bake — cakes, cookies, pastries, doughnuts, bread and drinks, freshly baked daily in Abraka, Delta.">
+
+  <link rel="stylesheet" href="assets/css/variables.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/shop.css">
+</head>
+<body data-page="shop">
+
+  <div id="icon-sprite" aria-hidden="true"></div>
+  <div id="site-header"></div>
+
+  <main>
+
+    <!-- ============ PAGE BANNER ============ -->
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Our Menu</span>
+        <h1>Everything We Bake</h1>
+        <p>Cakes, cookies, pastries, doughnuts, bread and drinks — all made fresh daily. Filter by category or search for something specific.</p>
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Shop</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SHOP ============ -->
+    <section>
+      <div class="container">
+
+        <div class="shop-toolbar" data-reveal="up">
+          <div class="filter-pills">
+            <button class="filter-pill is-active" data-filter="all">All</button>
+            <button class="filter-pill" data-filter="cakes">Cakes</button>
+            <button class="filter-pill" data-filter="cookies">Cookies</button>
+            <button class="filter-pill" data-filter="pastries">Pastries</button>
+            <button class="filter-pill" data-filter="doughnuts">Doughnuts</button>
+            <button class="filter-pill" data-filter="bread">Bread</button>
+            <button class="filter-pill" data-filter="drinks">Drinks</button>
+          </div>
+
+          <div class="shop-search">
+            <svg class="icon" aria-hidden="true"><use href="#icon-search"/></svg>
+            <label class="visually-hidden" for="shop-search-input">Search the menu</label>
+            <input id="shop-search-input" type="text" placeholder="Search the menu...">
+          </div>
+        </div>
+
+        <div class="shop-grid" id="shop-grid">
+
+          <article class="card shop-card" data-category="cakes" data-name="Celebration Cake">
+            <span class="shop-photo"><img src="https://images.unsplash.com/photo-1464347744102-11db6282f854?w=450&q=80&fit=crop&auto=format" alt="Celebration cake" loading="lazy"></span>
+            <span class="shop-card-body">
+              <h3>Celebration Cake</h3>
+              <p>Soft sponge cake, dressed up for any occasion.</p>
+              <span class="shop-price">₦8,500</span>
+              <a class="btn btn-primary btn-sm" href="https://wa.me/2347054272885?text=Hello%20Eben%27s%20Mix%20Nd%20Bake%2C%20I%27d%20like%20to%20order%20a%20Celebration%20Cake." target="_blank" rel="noopener">Order Now</a>
+            </span>
+          </article>
+
+          <article class="card shop-card" data-category="cakes" data-name="Chocolate Berry Cake">
+            <span class="shop-photo"><img src="https://images.unsplash.com/photo-1654379859210-ab9b4320b5fe?w=450&q=80&fit=crop&auto=format" alt="Chocolate cake with strawberries and blueberries" loading="lazy"></span>
+            <span class="shop-card-body">
+              <h3>Chocolate Berry Cake</h3>
+              <p>Rich cocoa layers with silky frosting and fresh berries.</p>
+              <span class="shop-price">₦9,000</span>
+              <a class="btn btn-primary btn-sm" href="https://wa.me/2347054272885?text=Hello%20Eben%27s%20Mix%20Nd%20Bake%2C%20I%27d%20like%20to%20order%20a%20Chocolate%20Berry%20Cake." target="_blank" rel="noopener">Order Now</a>
+            </span>
+          </article>
+
+          <article class="card shop-card" data-category="cakes" data-name="Tiered Wedding Cake">
+            <span class="shop-photo"><img src="https://images.unsplash.com/photo-1614878257906-91bdeb16c470?w=450&q=80&fit=crop&auto=format" alt="Tiered wedding cake" loading="lazy"></span>
+            <span class="shop-card-body">
+              <h3>Tiered Wedding Cake</h3>
+              <p>Multi-tier showstopper for weddings and big celebrations.</p>
+              <span class="shop-price">From ₦35,000</span>
+              <a class="btn btn-primary btn-sm" href="https://wa.me/2347054272885?text=Hello%20Eben%27s%20Mix%20Nd%20Bake%2C%20I%27d%20like%20to%20enquire%20about%20a%20Tiered%20Wedding%20Cake." target="_blank" rel="noopener">Order Now</a>
+            </span>
+          </article>
+
+          <article class="card shop-card" data-category="cakes" data-name="Cupcakes">
+            <span class="shop-photo"><img src="https://images.unsplash.com/photo-1649019778750-2e7d74838913?w=450&q=80&fit=crop&auto=format" alt="Pink frosted cupcakes" loading="lazy"></span>
+            <span class="shop-card-body">
+              <h3>Cupcakes (6 pack)</h3>
+              <p>Soft cupcakes, hand-frosted with your choice of topping.</p>
+              <span class="shop-price">₦3,000</span>
+              <a class="btn btn-primary btn-sm" href="https://wa.me/2347054272885?text=Hello%20Eben%27s%20Mix%20Nd%20Bake%2C%20I%27d%20like%20to%20order%20Cupcakes." target="_blank" rel="noopener">Order Now</a>
+            </span>
+          </article>
+
+          <article class="card shop-card" data-category="cookies" data-name="Chunky Cookies">
+            <span class="shop-photo"><img src="https://images.unsplash.com/photo-1495085570317-992279e0c33d?w=450&q=80&fit=crop&auto=format" alt="Chunky chocolate chip cookies" loading="lazy"></span>
+            <span class="shop-card-body">
+              <h3>Chunky Cookies</h3>
+              <p>12 chewy cookies, loaded with chocolate chips.</p>
+              <span class="shop-price">₦2,500</span>
+              <a class="btn btn-primary btn-sm" href="https://wa.me/2347054272885?text=Hello%20Eben%27s%20Mix%20Nd%20Bake%2C%20I%27d%20like%20to%20order%20Chunky%20Cookies." target="_blank" rel="noopener">Order Now</a>
+            </span>
+          </article>
+
+          <article class="card shop-card" data-category="pastries" data-name="Croissants">
+            <span class="shop-photo"><img src="https://images.unsplash.com/photo-1623334044303-241021148842?w=450&q=80&fit=crop&auto=format" alt="Fresh croissants" loading="lazy"></span>
+            <span class="shop-card-body">
+              <h3>Croissants</h3>
+              <p>Buttery, flaky croissants baked fresh every morning.</p>
+              <span class="shop-price">₦1,800</span>
+              <a class="btn btn-primary btn-sm" href="https://wa.me/2347054272885?text=Hello%20Eben%27s%20Mix%20Nd%20Bake%2C%20I%27d%20like%20to%20order%20Croissants." target="_blank" rel="noopener">Order Now</a>
+            </span>
+          </article>
+
+          <article class="card shop-card" data-category="pastries" data-name="Meat Pie">
+            <span class="shop-photo"><img src="https://images.unsplash.com/photo-1545668855-b923f0176935?w=450&q=80&fit=crop&auto=format" alt="Freshly baked meat pies" loading="lazy"></span>
+            <span class="shop-card-body">
+              <h3>Meat Pie</h3>
+              <p>Golden, flaky pastry filled with seasoned meat filling.</p>
+              <span class="shop-price">₦800</span>
+              <a class="btn btn-primary btn-sm" href="https://wa.me/2347054272885?text=Hello%20Eben%27s%20Mix%20Nd%20Bake%2C%20I%27d%20like%20to%20order%20Meat%20Pie." target="_blank" rel="noopener">Order Now</a>
+            </span>
+          </article>
+
+          <article class="card shop-card" data-category="doughnuts" data-name="Soft Doughnuts">
+            <span class="shop-photo"><img src="https://images.unsplash.com/photo-1714630011903-77155c14028e?w=450&q=80&fit=crop&auto=format" alt="Soft glazed doughnuts" loading="lazy"></span>
+            <span class="shop-card-body">
+              <h3>Soft Doughnuts</h3>
+              <p>A dozen pillow-soft doughnuts, glazed to order.</p>
+              <span class="shop-price">₦2,000</span>
+              <a class="btn btn-primary btn-sm" href="https://wa.me/2347054272885?text=Hello%20Eben%27s%20Mix%20Nd%20Bake%2C%20I%27d%20like%20to%20order%20Soft%20Doughnuts." target="_blank" rel="noopener">Order Now</a>
+            </span>
+          </article>
+
+          <article class="card shop-card" data-category="bread" data-name="Fresh Bread">
+            <span class="shop-photo"><img src="https://images.unsplash.com/photo-1709904749558-d943f5005b48?w=450&q=80&fit=crop&auto=format" alt="Fresh baked bread loaf" loading="lazy"></span>
+            <span class="shop-card-body">
+              <h3>Fresh Bread</h3>
+              <p>Soft, warm loaf baked fresh every day.</p>
+              <span class="shop-price">₦1,500</span>
+              <a class="btn btn-primary btn-sm" href="https://wa.me/2347054272885?text=Hello%20Eben%27s%20Mix%20Nd%20Bake%2C%20I%27d%20like%20to%20order%20Fresh%20Bread." target="_blank" rel="noopener">Order Now</a>
+            </span>
+          </article>
+
+          <article class="card shop-card" data-category="drinks" data-name="Refreshing Zobo">
+            <span class="shop-photo"><img src="https://images.unsplash.com/photo-1594136579292-d98588fe6429?w=450&q=80&fit=crop&auto=format" alt="Chilled glass of zobo drink" loading="lazy"></span>
+            <span class="shop-card-body">
+              <h3>Refreshing Zobo</h3>
+              <p>Chilled zobo drink, just as you like it.</p>
+              <span class="shop-price">₦3,500</span>
+              <a class="btn btn-primary btn-sm" href="https://wa.me/2347054272885?text=Hello%20Eben%27s%20Mix%20Nd%20Bake%2C%20I%27d%20like%20to%20order%20Refreshing%20Zobo." target="_blank" rel="noopener">Order Now</a>
+            </span>
+          </article>
+
+        </div>
+
+        <div class="shop-empty" id="shop-empty">
+          <p>No items match your search. Try a different keyword or category.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============ CUSTOM CAKE BANNER ============ -->
+    <section>
+      <div class="container">
+        <div class="cake-banner">
+          <div>
+            <h2>Don't See What You're Looking For?</h2>
+            <p>Build a custom cake with your own size, flavor, filling and theme — we'll send you a price before you commit to anything.</p>
+          </div>
+          <a class="btn btn-primary" href="cake-builder.html">Build Your Cake</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="site-footer"></div>
+
+  <a class="float-order" href="https://wa.me/2347054272885?text=Hello%20Eben%27s%20Mix%20Nd%20Bake%2C%20I%27d%20like%20to%20place%20an%20order." target="_blank" rel="noopener">
+    <svg class="icon icon-fill" aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+    <span>Order on WhatsApp</span>
+  </a>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/shop.js"></script>
+</body>
+</html>

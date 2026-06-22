@@ -1,0 +1,151 @@
+/* ============================================
+   Eben's Mix Nd Bake — Shop Page
+   ============================================ */
+
+.shop-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 44px;
+}
+
+.filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.filter-pill {
+  border: 1px solid var(--border);
+  background: var(--cream-soft);
+  color: var(--espresso);
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 9px 18px;
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  transition: background var(--transition), color var(--transition), border-color var(--transition);
+}
+.filter-pill:hover {
+  border-color: var(--accent);
+}
+.filter-pill.is-active {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: var(--cream-soft);
+}
+
+.shop-search {
+  position: relative;
+  width: 100%;
+  max-width: 260px;
+}
+.shop-search .icon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 17px;
+  height: 17px;
+  color: var(--text-soft);
+}
+.shop-search input {
+  width: 100%;
+  border: 1px solid var(--border);
+  background: var(--cream-soft);
+  border-radius: var(--radius-pill);
+  padding: 11px 16px 11px 40px;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  color: var(--text);
+}
+.shop-search input:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+.shop-search input::placeholder { color: var(--text-soft); }
+
+.shop-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 26px;
+}
+
+.shop-card {
+  text-align: center;
+  overflow: hidden;
+  padding-bottom: 22px;
+}
+.shop-card.is-hidden { display: none; }
+
+.shop-photo {
+  width: 100%;
+  height: 170px;
+  overflow: hidden;
+}
+.shop-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition);
+}
+.shop-card:hover .shop-photo img { transform: scale(1.06); }
+
+.shop-card-body { padding: 18px 18px 0; }
+.shop-card-body h3 { margin-bottom: 4px; font-size: 1.05rem; }
+.shop-card-body p {
+  font-size: 0.85rem;
+  margin-bottom: 14px;
+}
+.shop-price {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--raspberry);
+  font-size: 1.1rem;
+  display: block;
+  margin-bottom: 14px;
+}
+
+.shop-empty {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--text-soft);
+  display: none;
+}
+.shop-empty.is-visible { display: block; }
+
+@media (max-width: 1000px) {
+  .shop-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 540px) {
+  .shop-grid { grid-template-columns: minmax(0, 1fr); }
+  .shop-toolbar { flex-direction: column; align-items: stretch; }
+  .shop-search { max-width: none; }
+}
+
+/* ---------- Custom cake banner ---------- */
+.cake-banner {
+  background: linear-gradient(120deg, var(--accent) 0%, var(--raspberry) 100%);
+  border-radius: var(--radius-lg);
+  padding: 48px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) auto;
+  align-items: center;
+  gap: 28px;
+  color: var(--cream-soft);
+}
+.cake-banner h2, .cake-banner p { color: var(--cream-soft); }
+.cake-banner p { opacity: 0.9; max-width: 420px; margin-bottom: 0; }
+.cake-banner .btn-primary { background: var(--espresso); }
+.cake-banner .btn-primary:hover { background: #34200F; }
+
+@media (max-width: 700px) {
+  .cake-banner {
+    grid-template-columns: minmax(0, 1fr);
+    text-align: center;
+    padding: 36px 26px;
+  }
+  .cake-banner p { margin-inline: auto; margin-bottom: 20px; }
+}

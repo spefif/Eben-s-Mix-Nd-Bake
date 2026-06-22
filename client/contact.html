@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Eben's Mix Nd Bake</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#8B5E3C">
+  <meta name="description" content="Get in touch with Eben's Mix Nd Bake in Abraka, Delta. Order on WhatsApp, call us, or send a message and we'll get back to you.">
+
+  <link rel="stylesheet" href="assets/css/variables.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/contact.css">
+</head>
+<body data-page="contact">
+
+  <div id="icon-sprite" aria-hidden="true"></div>
+  <div id="site-header"></div>
+
+  <main>
+
+    <!-- ============ PAGE BANNER ============ -->
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">We'd love to hear from you</span>
+        <h1>Get In Touch</h1>
+        <p>Whether you want to place an order, ask about a custom cake, or just say hello — we're right here.</p>
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Contact</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section>
+      <div class="container">
+        <div class="contact-grid">
+
+          <!-- ── Info column ── -->
+          <div class="contact-info" data-reveal="left">
+            <span class="eyebrow">Find us</span>
+            <h2>Visit or Message Us</h2>
+            <p>We're open six days a week. The quickest way to reach us is WhatsApp — we usually reply within minutes.</p>
+
+            <div class="info-list">
+              <div class="info-item">
+                <span class="info-icon"><svg class="icon" aria-hidden="true"><use href="#icon-pin"/></svg></span>
+                <div class="info-text">
+                  <strong>Our Location</strong>
+                  <span>Beside Delsu, Abraka, Delta State, Nigeria</span>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <span class="info-icon"><svg class="icon icon-fill" aria-hidden="true"><use href="#icon-whatsapp"/></svg></span>
+                <div class="info-text">
+                  <strong>WhatsApp Orders</strong>
+                  <a href="https://wa.me/2347054272885" target="_blank" rel="noopener">+234 705 427 2885</a>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <span class="info-icon"><svg class="icon" aria-hidden="true"><use href="#icon-phone"/></svg></span>
+                <div class="info-text">
+                  <strong>Phone</strong>
+                  <a href="tel:+2347054272885">+234 705 427 2885</a>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <span class="info-icon"><svg class="icon" aria-hidden="true"><use href="#icon-mail"/></svg></span>
+                <div class="info-text">
+                  <strong>Email</strong>
+                  <a href="mailto:ebens@gmail.com">ebens@gmail.com</a>
+                </div>
+              </div>
+            </div>
+
+            <dl class="hours-grid">
+              <dt>Monday – Saturday</dt>
+              <dd>8:00am – 6:00pm</dd>
+              <dt>Sunday</dt>
+              <dd>10:00am – 4:00pm</dd>
+            </dl>
+
+            <div class="whatsapp-strip">
+              <svg class="icon icon-fill" aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+              <div>
+                <strong>Quickest way to order</strong>
+                <span>Message us and we usually reply in minutes</span>
+              </div>
+              <a class="btn btn-sm" href="https://wa.me/2347054272885?text=Hello%20Eben%27s%20Mix%20Nd%20Bake%2C%20I%27d%20like%20to%20place%20an%20order." target="_blank" rel="noopener">Chat Now</a>
+            </div>
+          </div>
+
+          <!-- ── Form column ── -->
+          <div class="contact-form-card" data-reveal="right">
+            <h3>Send Us a Message</h3>
+
+            <form id="contact-form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="cf-name">Your Name</label>
+                  <input id="cf-name" type="text" placeholder="e.g. Chiamaka Obi" required>
+                </div>
+                <div class="form-group">
+                  <label for="cf-phone">Phone Number</label>
+                  <input id="cf-phone" type="tel" placeholder="e.g. 0815 000 0000" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="cf-email">Email Address</label>
+                <input id="cf-email" type="email" placeholder="you@example.com">
+              </div>
+
+              <div class="form-group">
+                <label for="cf-subject">What's this about?</label>
+                <select id="cf-subject">
+                  <option value="" disabled selected>Select a topic</option>
+                  <option value="Place an order">Place an order</option>
+                  <option value="Custom cake enquiry">Custom cake enquiry</option>
+                  <option value="Delivery question">Delivery question</option>
+                  <option value="Pricing question">Pricing question</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="cf-message">Message</label>
+                <textarea id="cf-message" placeholder="Tell us what you need..." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+                <svg class="icon" aria-hidden="true"><use href="#icon-send"/></svg>
+                Send via WhatsApp
+              </button>
+            </form>
+
+            <div class="form-success" id="form-success">
+              <svg class="icon" aria-hidden="true"><use href="#icon-check"/></svg>
+              <h3>Message Sent!</h3>
+              <p>Your message has been pre-filled in WhatsApp. Complete the send there and we'll get back to you shortly.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div id="site-footer"></div>
+
+  <a class="float-order" href="https://wa.me/2347054272885?text=Hello%20Eben%27s%20Mix%20Nd%20Bake%2C%20I%27d%20like%20to%20get%20in%20touch." target="_blank" rel="noopener">
+    <svg class="icon icon-fill" aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+    <span>Order on WhatsApp</span>
+  </a>
+
+  <script src="assets/js/main.js"></script>
+  <script>
+    document.getElementById('contact-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const name    = document.getElementById('cf-name').value.trim();
+      const phone   = document.getElementById('cf-phone').value.trim();
+      const email   = document.getElementById('cf-email').value.trim();
+      const subject = document.getElementById('cf-subject').value;
+      const message = document.getElementById('cf-message').value.trim();
+
+      const lines = [
+        `Hello Eben's Mix Nd Bake,`,
+        ``,
+        subject ? `Topic: ${subject}` : null,
+        ``,
+        message,
+        ``,
+        `From: ${name}`,
+        phone ? `Phone: ${phone}` : null,
+        email ? `Email: ${email}` : null,
+      ].filter((l) => l !== null).join('\n');
+
+      const url = `https://wa.me/2347054272885?text=${encodeURIComponent(lines)}`;
+      window.open(url, '_blank', 'noopener');
+
+      document.getElementById('contact-form').style.display = 'none';
+      document.getElementById('form-success').classList.add('is-visible');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "Eben's Mix Nd Bake",
+  "short_name": "Eben's Bakery",
+  "description": "Fresh bread, cakes, cookies and custom orders — baked daily in Abraka, Delta.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#F5F1EA",
+  "theme_color": "#8B5E3C",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

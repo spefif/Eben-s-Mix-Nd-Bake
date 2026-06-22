@@ -1,0 +1,118 @@
+/* ============================================
+   Eben's Mix Nd Bake — Gallery Page
+   ============================================ */
+
+.gallery-toolbar {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 44px;
+}
+
+.gallery-full-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.gallery-item {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  cursor: pointer;
+  aspect-ratio: 4 / 3.2;
+  display: block;
+  border: none;
+  padding: 0;
+  background: var(--cream-soft);
+}
+.gallery-item.is-hidden { display: none; }
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform var(--transition);
+}
+.gallery-item:hover img { transform: scale(1.06); }
+
+.gallery-item-label {
+  position: absolute;
+  left: 0; right: 0; bottom: 0;
+  padding: 16px;
+  background: linear-gradient(to top, rgba(43,27,17,0.78), rgba(43,27,17,0));
+  color: var(--cream-soft);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-align: left;
+}
+
+@media (max-width: 900px) {
+  .gallery-full-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 520px) {
+  .gallery-full-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* ---------- Lightbox ---------- */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  background: rgba(43, 27, 17, 0.92);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--transition);
+}
+.lightbox.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.lightbox-figure {
+  position: relative;
+  max-width: 900px;
+  max-height: 85vh;
+  width: 100%;
+}
+.lightbox-figure img {
+  width: 100%;
+  height: 100%;
+  max-height: 85vh;
+  object-fit: contain;
+  border-radius: var(--radius-md);
+}
+.lightbox-caption {
+  text-align: center;
+  color: var(--cream-soft);
+  margin-top: 14px;
+  font-size: 0.9rem;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: -18px;
+  right: -18px;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: var(--cream-soft);
+  color: var(--espresso);
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: var(--shadow-md);
+}
+.lightbox-close .icon { width: 18px; height: 18px; }
+
+@media (max-width: 600px) {
+  .lightbox { padding: 20px; }
+  .lightbox-close { top: -14px; right: 0; }
+}

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery — Eben's Mix Nd Bake</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#8B5E3C">
+  <meta name="description" content="Browse our gallery of freshly baked cakes, cookies, pastries and custom orders from Eben's Mix Nd Bake in Abraka, Delta.">
+
+  <link rel="stylesheet" href="assets/css/variables.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/shop.css">
+  <link rel="stylesheet" href="assets/css/gallery.css">
+</head>
+<body data-page="gallery">
+
+  <div id="icon-sprite" aria-hidden="true"></div>
+  <div id="site-header"></div>
+
+  <main>
+
+    <!-- ============ PAGE BANNER ============ -->
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">From our kitchen</span>
+        <h1>Our Gallery</h1>
+        <p>Real orders, real celebrations — a look at what comes out of Eben's Mix Nd Bake every day.</p>
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Gallery</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY GRID ============ -->
+    <section>
+      <div class="container">
+
+        <div class="gallery-toolbar" data-reveal="up">
+          <button class="filter-pill is-active" data-filter="all">All</button>
+          <button class="filter-pill" data-filter="cakes">Cakes</button>
+          <button class="filter-pill" data-filter="cookies">Cookies &amp; Pastries</button>
+          <button class="filter-pill" data-filter="custom">Custom Orders</button>
+          <button class="filter-pill" data-filter="kitchen">Behind the Scenes</button>
+        </div>
+
+        <div class="gallery-full-grid" id="gallery-grid">
+
+          <button class="gallery-item" data-category="cakes" aria-label="View celebration cake">
+            <img src="https://images.unsplash.com/photo-1464347744102-11db6282f854?w=700&q=80&fit=crop&auto=format" alt="Layered celebration cake" loading="lazy">
+            <span class="gallery-item-label">Celebration Cake</span>
+          </button>
+
+          <button class="gallery-item" data-category="cakes" aria-label="View chocolate berry cake">
+            <img src="https://images.unsplash.com/photo-1654379859210-ab9b4320b5fe?w=700&q=80&fit=crop&auto=format" alt="Chocolate cake with strawberries and blueberries" loading="lazy">
+            <span class="gallery-item-label">Chocolate Berry Cake</span>
+          </button>
+
+          <button class="gallery-item" data-category="custom" aria-label="View custom tiered wedding cake">
+            <img src="https://images.unsplash.com/photo-1614878257906-91bdeb16c470?w=700&q=80&fit=crop&auto=format" alt="Custom tiered wedding cake" loading="lazy">
+            <span class="gallery-item-label">Custom Wedding Cake</span>
+          </button>
+
+          <button class="gallery-item" data-category="cakes" aria-label="View cupcakes">
+            <img src="https://images.unsplash.com/photo-1649019778750-2e7d74838913?w=700&q=80&fit=crop&auto=format" alt="Pink frosted cupcakes with sprinkles" loading="lazy">
+            <span class="gallery-item-label">Cupcakes</span>
+          </button>
+
+          <button class="gallery-item" data-category="cookies" aria-label="View chunky cookies">
+            <img src="https://images.unsplash.com/photo-1495085570317-992279e0c33d?w=700&q=80&fit=crop&auto=format" alt="Chunky chocolate chip cookies on a tray" loading="lazy">
+            <span class="gallery-item-label">Chunky Cookies</span>
+          </button>
+
+          <button class="gallery-item" data-category="cookies" aria-label="View croissants">
+            <img src="https://images.unsplash.com/photo-1623334044303-241021148842?w=700&q=80&fit=crop&auto=format" alt="Freshly baked croissants" loading="lazy">
+            <span class="gallery-item-label">Croissants</span>
+          </button>
+
+          <button class="gallery-item" data-category="kitchen" aria-label="View cake decorating behind the scenes">
+            <img src="https://images.unsplash.com/photo-1508365506999-5fb01a52525d?w=700&q=80&fit=crop&auto=format" alt="Hands decorating a cake in the kitchen" loading="lazy">
+            <span class="gallery-item-label">Behind the Scenes</span>
+          </button>
+
+          <button class="gallery-item" data-category="cookies" aria-label="View fresh pastries">
+            <img src="https://images.unsplash.com/photo-1545668855-b923f0176935?w=700&q=80&fit=crop&auto=format" alt="Assorted freshly baked pastries" loading="lazy">
+            <span class="gallery-item-label">Fresh Pastries</span>
+          </button>
+
+          <button class="gallery-item" data-category="custom" aria-label="View custom order">
+            <img src="https://images.unsplash.com/photo-1720091382934-fc9fdff94857?w=700&q=80&fit=crop&auto=format" alt="Display case of custom baked goods" loading="lazy">
+            <span class="gallery-item-label">Custom Bake Display</span>
+          </button>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section>
+      <div class="container">
+        <div class="cake-banner">
+          <div>
+            <h2>Ready to Order?</h2>
+            <p>Message us on WhatsApp with what you'd like and we'll get back to you with pricing, pickup or delivery details right away.</p>
+          </div>
+          <a class="btn btn-primary" href="https://wa.me/2347054272885?text=Hello%20Eben%27s%20Mix%20Nd%20Bake%2C%20I%27d%20like%20to%20place%20an%20order." target="_blank" rel="noopener">
+            <svg class="icon icon-fill" aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+            Order on WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <figure class="lightbox-figure">
+      <button class="lightbox-close" id="lightbox-close" aria-label="Close image viewer">
+        <svg class="icon" aria-hidden="true"><use href="#icon-close"/></svg>
+      </button>
+      <img id="lightbox-img" src="" alt="">
+      <figcaption class="lightbox-caption" id="lightbox-caption"></figcaption>
+    </figure>
+  </div>
+
+  <div id="site-footer"></div>
+
+  <a class="float-order" href="https://wa.me/2347054272885?text=Hello%20Eben%27s%20Mix%20Nd%20Bake%2C%20I%27d%20like%20to%20place%20an%20order." target="_blank" rel="noopener">
+    <svg class="icon icon-fill" aria-hidden="true"><use href="#icon-whatsapp"/></svg>
+    <span>Order on WhatsApp</span>
+  </a>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/gallery.js"></script>
+</body>
+</html>
